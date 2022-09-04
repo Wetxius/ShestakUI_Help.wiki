@@ -1,26 +1,19 @@
-#### Info
-* Setup - All settings are changed in the file ShestakUI\Config\Settings.lua or in-game options(/cfg).
-* Screen resolution - All resolutions above 1280 pixels horizontally.
-* Screen mode - Full screen.
-#### Installation
-<details>
-  <summary>General</summary>
+#### F.A.Q.
+**Q: How can I see my bags?**
+A: Right click on the X button when you have your inventory open to present a menu with various options.
 
-```
-* Delete/backup your current UI.
-* Copy all from archive to your World of Warcraft folder(WoW\Interface\AddOns\).
-```
-</details>
-<details>
-  <summary>Additional</summary>
+**Q: How can I move my the bag window?**
+A: Shift-drag the window while out of combat.
 
-```lua
-* Если у Вас установлен MSBT: В игре введите команду "/settings msbt".
-* Если у Вас установлен DBM: В игре введите команду "/settings dbm".
-* Если у Вас установлен DXE: В игре введите команду "/settings dxe".
-* Если у Вас установлен Skada: В игре введите команду "/settings skada".
-```
-</details>
+**Q: How do I disable auto-repair?**
+A: Right-click on the durability datatext in the bottom right corner.
+
+**Q: How do I disable auto-vendor?**
+A: Right click on the currency datatext that displays your gold/silver/copper count when you have the inventory open.
+
+**Q: How do I make the XP bar / Reputation bar mouseover?**
+A: Middle-click over the bar you'd like to toggle mouseover for. 
+
 
 #### Commands
 
