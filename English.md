@@ -28,19 +28,17 @@
     <summary>Основные команды</summary>
 
 ```lua
-* /cfg - Открыть настройки интерфейса.
-* /moveui - Перемещение элементов интерфейса.
-* /hb - Назначение клавиш.
-* /rl - Перезагрузка интерфейса.
-* /rc - Проверка готовности группы/рейда.
-* /gm - Помощь по игре и связь с ГМ.
-* /ej - Атлас подземелий.
-* /role - Проверка ролей в группе/рейде.
-* /rd - Расформировать группу/рейд.
-* /convert - Конвертация группу в рейд и обратно.
-* /uihelp - Описание команд.
-* /en - Включение модификации. Необходимо перезагрузить интерфейс с помощью команды /rl.
-* /dis - Выключение модификации.
+/config, /cfg       Open interface settings.
+/moveui             Moving interface elements.
+/hb                 Binding keys.
+/rl                 Reload interface.
+/rc                 Activates a ready check.
+/gm                 Opens GM frame.
+/rd                 Disband party or raid.
+/convert            Convert to party or raid.
+/uihelp             Description of commands.
+/en ADDON_NAME      Enable addon. Changes will be made after UI reload. Example: /en Filger
+/dis ADDON_NAME     Disable addon. Example: /dis Filger
 ```
 </details>
 
@@ -48,14 +46,14 @@
   <summary>Команды настроек</summary>
 
 ```lua
-/resetui - Сброс общих настроек ShestakUI.
-/resetuf - Сброс позиций юнит фреймов на стандартные.
-/resetconfig - Сброс настроек ShestakUI_Config.
-/resetstats - Сброс статистики золота и проведенного времени.
-/settings msbt - Настраивает MSBT на заранее установленные настройки.
-/settings dbm - Настраивает DBM на заранее установленные настройки.
-/settings dxe - Настраивает DXE на заранее установленные настройки.
-/settings all - Настраивает вышеприведенные модификации на заранее установленные настройки.
+/resetui            Resets general settings to default.
+/resetuf            Resets the unit frames to their default position.
+/resetconfig        Resets ShestakUI_Config settings.
+/resetstats         Resets the statistics of gold and time spent.
+/settings msbt      Applies settings to MSBT.
+/settings dbm       Applies settings to DBM.
+/settings skada     Applies settings to Skada.
+/settings all       Applies settings to all addons.
 ```
 </details>
 
@@ -63,18 +61,16 @@
   <summary>Команды модулей</summary>
 
 ```lua
-/litestats - Помощь для инфо-текстов.
-/dbmtest - Тест DBM.
-/enemycd - Тест вражеских перезарядок.
-/raidcd - Тест рейдовых перезарядок.
-/pulsecd - Тест своих перезарядок.
-/threat - Тест списка угрозы.
-/testuf - Тест юнит фреймов.
-/bags - Управление сумками.
-/xct - Управление текстом боя.
-/tach - Тест Blizzard уведомлений
-/teb - Тест и перемещение Blizzard Extra Action Button.
-/testroll - Тест групповой добычи.
+/litestats, /ls     Help for LiteStats.
+/dbmtest            DBM test mode.
+/enemycd            Enemy cooldown test.
+/raidcd             Raid cooldown test.
+/pulsecd            Self cooldown pulse test.
+/threat             Threat meter test.
+/testuf             Unit frame test.
+/bags               Managing bags.
+/xct                Manage the combat text.
+/testroll           Test group roll.
 ```
 </details>
 
@@ -82,13 +78,11 @@
   <summary>Дополнительные команды</summary>
 
 ```lua
-/ss - Переключение набора талантов.
-/heal - Переключает на "Heal" раскладку.
-/dps - Переключает на "DPS" раскладку.
-/teleport - Телепортация из случайного подземелья.
-/farmmode или /fm - Увеличивает миникарту.
-/tt - Шепнуть цели.
-/ainv - Включение автоматического приглашения.
-/align - Сетка для выравнивания интерфейса.
+/heal               Switches to "Heal" layout.
+/dps                Switches to "DPS" layout.
+/farmmode, /fm      Increases the minimap.
+/tt                 Whisper target.
+/ainv               Enabling automatic invitation.
+/align              Grid alignment interface.
 ```
 </details>
