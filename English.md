@@ -22,10 +22,10 @@
 ```
 </details>
 
-#### Консольные команды
+#### Commands
 
   <details>
-    <summary>Основные команды</summary>
+    <summary>Main Commands</summary>
 
 ```lua
 /config, /cfg       Open interface settings.
@@ -43,7 +43,7 @@
 </details>
 
 <details>
-  <summary>Команды настроек</summary>
+  <summary>Settings Commands</summary>
 
 ```lua
 /resetui            Resets general settings to default.
@@ -58,7 +58,7 @@
 </details>
 
 <details>
-  <summary>Команды модулей</summary>
+  <summary>AddOns Commands</summary>
 
 ```lua
 /litestats, /ls     Help for LiteStats.
@@ -75,7 +75,7 @@
 </details>
 
 <details>
-  <summary>Дополнительные команды</summary>
+  <summary>Additional Commands</summary>
 
 ```lua
 /heal               Switches to "Heal" layout.
