@@ -1,18 +1,18 @@
-#### Общее
-* Настройка - Внутриигровые настройки(/cfg) или в файле ShestakUI\Config\Settings.lua.
-* Разрешение экрана - Любое разрешение экрана выше 1280 пикселей по горизонтали.
-* Режим - Во весь экран или оконный режим с включенной опцией "Постоянный размер".
-#### Установка
+#### Info
+* Setup - All settings are changed in the file ShestakUI\Config\Settings.lua or in-game options(/cfg).
+* Screen resolution - All resolutions above 1280 pixels horizontally.
+* Screen mode - Full screen.
+#### Installation
 <details>
-  <summary>Основная</summary>
+  <summary>General</summary>
 
 ```
-* Удалите папку "Interface\AddOns" или сделайте резервную копию.
-* Скопируйте содержимое архива в папку "Interface\AddOns\".
+* Delete/backup your current UI.
+* Copy all from archive to your World of Warcraft folder(WoW\Interface\AddOns\).
 ```
 </details>
 <details>
-  <summary>Дополнительная</summary>
+  <summary>Additional</summary>
 
 ```lua
 * Если у Вас установлен MSBT: В игре введите команду "/settings msbt".
