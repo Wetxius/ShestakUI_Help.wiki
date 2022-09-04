@@ -1,18 +1,23 @@
 #### F.A.Q.
-**Q: How can I see my bags?**
-A: Right click on the X button when you have your inventory open to present a menu with various options.
+> **How can I see my bags?**
 
-**Q: How can I move my the bag window?**
-A: Shift-drag the window while out of combat.
+Right click on the X button when you have your inventory open to present a menu with various options.
 
-**Q: How do I disable auto-repair?**
-A: Right-click on the durability datatext in the bottom right corner.
+> **How can I move my the bag window?**
 
-**Q: How do I disable auto-vendor?**
-A: Right click on the currency datatext that displays your gold/silver/copper count when you have the inventory open.
+Shift-drag the window while out of combat.
 
-**Q: How do I make the XP bar / Reputation bar mouseover?**
-A: Middle-click over the bar you'd like to toggle mouseover for. 
+> **How do I disable auto-repair?**
+
+Right-click on the durability datatext in the bottom right corner.
+
+> **How do I disable auto-vendor?**
+
+Right click on the currency datatext that displays your gold/silver/copper count when you have the inventory open.
+
+> **How do I make the XP bar / Reputation bar mouseover?**
+
+Middle-click over the bar you'd like to toggle mouseover for. 
 
 
 #### Commands
