@@ -76,11 +76,8 @@ Middle-click over the bar you'd like to toggle mouseover for.
   <summary>Additional Commands</summary>
 
 ```lua
-/heal               Switches to "Heal" layout.
-/dps                Switches to "DPS" layout.
 /farmmode, /fm      Increases the minimap.
 /tt                 Whisper target.
 /ainv               Enabling automatic invitation.
-/align              Grid alignment interface.
 ```
 </details>
