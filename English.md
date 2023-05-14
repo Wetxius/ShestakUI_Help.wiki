@@ -28,7 +28,7 @@ Middle-click over the bar you'd like to toggle mouseover for.
 ```lua
 /config, /cfg       Open interface settings.
 /moveui             Moving interface elements.
-/bindkey            Binding keys.
+/bk                 Binding keys.
 /rl                 Reload interface.
 /rc                 Activates a ready check.
 /gm                 Opens GM frame.
