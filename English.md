@@ -26,7 +26,7 @@ Middle-click over the bar you'd like to toggle mouseover for.
     <summary>Main Commands</summary>
 
 ```lua
-/config, /cfg       Open interface settings.
+/cfg                Open interface settings.
 /moveui             Moving interface elements.
 /bk                 Binding keys.
 /rl                 Reload interface.
@@ -58,7 +58,7 @@ Middle-click over the bar you'd like to toggle mouseover for.
   <summary>AddOns Commands</summary>
 
 ```lua
-/litestats, /ls     Help for LiteStats.
+/ls                 Help for LiteStats.
 /enemycd            Enemy cooldown test.
 /raidcd             Raid cooldown test.
 /pulsecd            Self cooldown pulse test.
@@ -74,7 +74,7 @@ Middle-click over the bar you'd like to toggle mouseover for.
   <summary>Additional Commands</summary>
 
 ```lua
-/farmmode, /fm      Increases the minimap.
+/fm                 Increases size of the minimap.
 /tt                 Whisper target.
 /ainv               Enabling automatic invitation.
 /en ADDON_NAME      Enable addon. Changes will be made after UI reload. Example: /en Filger
