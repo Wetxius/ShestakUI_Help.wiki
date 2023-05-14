@@ -28,15 +28,13 @@ Middle-click over the bar you'd like to toggle mouseover for.
 ```lua
 /config, /cfg       Open interface settings.
 /moveui             Moving interface elements.
-/hb                 Binding keys.
+/bindkey            Binding keys.
 /rl                 Reload interface.
 /rc                 Activates a ready check.
 /gm                 Opens GM frame.
 /rd                 Disband party or raid.
 /convert            Convert to party or raid.
 /uihelp             Description of commands.
-/en ADDON_NAME      Enable addon. Changes will be made after UI reload. Example: /en Filger
-/dis ADDON_NAME     Disable addon. Example: /dis Filger
 ```
 </details>
 
@@ -50,6 +48,7 @@ Middle-click over the bar you'd like to toggle mouseover for.
 /resetstats         Resets the statistics of gold and time spent.
 /settings msbt      Applies settings to MSBT.
 /settings dbm       Applies settings to DBM.
+/settings bw        Applies settings to BigWigs.
 /settings skada     Applies settings to Skada.
 /settings all       Applies settings to all addons.
 ```
@@ -60,15 +59,14 @@ Middle-click over the bar you'd like to toggle mouseover for.
 
 ```lua
 /litestats, /ls     Help for LiteStats.
-/dbmtest            DBM test mode.
 /enemycd            Enemy cooldown test.
 /raidcd             Raid cooldown test.
 /pulsecd            Self cooldown pulse test.
 /threat             Threat meter test.
 /testuf             Unit frame test.
-/bags               Managing bags.
 /xct                Manage the combat text.
 /testroll           Test group roll.
+/dbmtest            DBM test mode.
 ```
 </details>
 
@@ -79,5 +77,7 @@ Middle-click over the bar you'd like to toggle mouseover for.
 /farmmode, /fm      Increases the minimap.
 /tt                 Whisper target.
 /ainv               Enabling automatic invitation.
+/en ADDON_NAME      Enable addon. Changes will be made after UI reload. Example: /en Filger
+/dis ADDON_NAME     Disable addon. Example: /dis Filger
 ```
 </details>
