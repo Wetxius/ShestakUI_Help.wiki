@@ -19,6 +19,10 @@ Right click on the currency datatext that displays your gold/silver/copper count
 
 Middle-click over the bar you'd like to toggle mouseover for. 
 
+> **How to disable coordinates on the map?**
+
+Click on the magnifying glass button in the upper right corner and disable the item in the menu that appears.
+
 
 #### Commands
 
